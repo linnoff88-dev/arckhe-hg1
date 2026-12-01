@@ -23,7 +23,7 @@
   --color-accent-dark: #dc2626;
 
   --color-success: #10b981;
-  --color-warning: #f59e0b;
+  --color-warning: #6C67BD;
   --color-error: #ef4444;
 
   --ifm-code-font-size: 95%;
@@ -167,7 +167,7 @@ code {
   --tier-2-dark: #7e3a9d;
   --tier-3a-color: #10b981;
   --tier-3a-dark: #059669;
-  --tier-4s-color: #f59e0b;
+  --tier-4s-color: #6C67BD;
   --tier-4s-dark: #d97706;
 }
 
@@ -178,8 +178,8 @@ code {
   --tier-2-dark: #8b5cf6;
   --tier-3a-color: #34d399;
   --tier-3a-dark: #10b981;
-  --tier-4s-color: #fbbf24;
-  --tier-4s-dark: #f59e0b;
+  --tier-4s-color: #AA85B1;
+  --tier-4s-dark: #6C67BD;
 }
 
 /* === Hero Module Section === */
