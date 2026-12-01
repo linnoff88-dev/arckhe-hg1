@@ -302,7 +302,7 @@ O MVP será considerado bem-sucedido se:
 
 **Repository Structure:**
 ```
-HG1/
+arckhe-hg1/
 ├── content/              # Conteúdo Markdown
 │   ├── tier1/
 │   ├── tier2/

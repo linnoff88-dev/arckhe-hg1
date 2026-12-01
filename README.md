@@ -6,7 +6,7 @@
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Built with Docusaurus](https://img.shields.io/badge/Built%20with-Docusaurus%203-brightgreen.svg)](https://docusaurus.io/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue.svg)](https://www.typescriptlang.org/)
-[![Deploy Status](https://github.com/linnoff88-dev/HG1/actions/workflows/deploy.yml/badge.svg)](https://github.com/linnoff88-dev/HG1/actions)
+[![Deploy Status](https://github.com/linnoff88-dev/arckhe-hg1/actions/workflows/deploy.yml/badge.svg)](https://github.com/linnoff88-dev/arckhe-hg1/actions)
 
 ê°Å¸ÅÂ **[Acesse o site](https://linnoff88-dev.github.io/
 
@@ -92,7 +92,7 @@ pnpm install
 pnpm start
 ```
 
-O site estarêÂ¡ disponêÂ­vel em **`http://localhost:3000/HG1/`**
+O site estarêÂ¡ disponêÂ­vel em **`http://localhost:3000/arckhe-hg1/`**
 
 ### Build para ProduêÂ§êÂ£o
 
@@ -109,7 +109,7 @@ pnpm serve
 ## ê°Å¸âÂ Estrutura do Projeto
 
 ```
-HG1/
+arckhe-hg1/
 ê¢âÅê¢ââ¬ê¢ââ¬ docs/                       # ConteêÂºdo educacional (MDX)
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ tier1/                 # ê¢Åâ¦ 10 mêÂ³dulos completos
 ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ introducao.mdx
@@ -253,7 +253,7 @@ Este projeto estêÂ¡ licenciado sob a **LicenêÂ§a MIT** - veja o arquiv
 
 ### Projetos que Inspiraram
 
-- **FETD, FEI, FEP** - PadrêÂ£o de design e estrutura de cursos (linnoff88-dev.github.io)
+- **FETD, FEI, FEP** - PadrêÂ£o de design e estrutura de cursos (https://linnoff88-dev.github.io)
 - **Unitree Robotics** - DocumentaêÂ§êÂ£o têÂ©cnica e especificaêÂ§êÂµes
 - **Boston Dynamics** - VêÂ­deos e materiais educacionais
 - **Tesla AI** - Blog e updates sobre Optimus
@@ -268,8 +268,8 @@ Este projeto estêÂ¡ licenciado sob a **LicenêÂ§a MIT** - veja o arquiv
 
 ## ê°Å¸âÅ¾ Contato
 
-- **GitHub Issues:** [Reporte bugs ou sugira features](https://github.com/linnoff88-dev/HG1/issues)
-- **Discussions:** [Perguntas e discussêÂµes](https://github.com/linnoff88-dev/HG1/discussions)
+- **GitHub Issues:** [Reporte bugs ou sugira features](https://github.com/linnoff88-dev/arckhe-hg1/issues)
+- **Discussions:** [Perguntas e discussêÂµes](https://github.com/linnoff88-dev/arckhe-hg1/discussions)
 - **Email:** [nmaldaner@example.com](mailto:nmaldaner@example.com)
 
 ---
@@ -288,7 +288,7 @@ Este projeto estêÂ¡ licenciado sob a **LicenêÂ§a MIT** - veja o arquiv
 
 **ê°Å¸Â¤â Feito com ê¢ÂÂ¤ê¯Â¸Â pela comunidade de robêÂ³tica**
 
-[ê°Å¸ÅÅ¸ Star no GitHub](https://github.com/linnoff88-dev/HG1) ê¢â¬Â¢ [ê°Å¸Ââº Reportar Bug](https://github.com/linnoff88-dev/HG1/issues) ê¢â¬Â¢ [ê°Å¸âÂ¡ Sugerir Feature](https://github.com/linnoff88-dev/HG1/issues/new)
+[ê°Å¸ÅÅ¸ Star no GitHub](https://github.com/linnoff88-dev/HG1) ê¢â¬Â¢ [ê°Å¸Ââº Reportar Bug](https://github.com/linnoff88-dev/arckhe-hg1/issues) ê¢â¬Â¢ [ê°Å¸âÂ¡ Sugerir Feature](https://github.com/linnoff88-dev/arckhe-hg1/issues/new)
 
 </div>
 
