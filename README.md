@@ -8,9 +8,9 @@
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Built with Docusaurus](https://img.shields.io/badge/Built%20with-Docusaurus%203-brightgreen.svg)](https://docusaurus.io/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue.svg)](https://www.typescriptlang.org/)
-[![Deploy Status](https://github.com/linnoff88-dev/HG1/actions/workflows/deploy.yml/badge.svg)](https://github.com/linnoff88-dev/HG1/actions)
+[![Deploy Status](https://github.com/linnoff88-dev/arckhe-hg1//actions/workflows/deploy.yml/badge.svg)](https://github.com/linnoff88-dev/arckhe-hg1//actions)
 
-🌐 **[Acesse o site](https://linnoff88-dev.github.io/arckhe-hg1/HG1/)**
+🌐 **[Acesse o site](https://linnoff88-dev.github.io/arckhe-hg1/)**
 
 ---
 
@@ -84,7 +84,7 @@ pnpm 8.0+
 
 ```bash
 # Clone o repositório
-git clone https://github.com/linnoff88-dev/HG1.git
+git clone https://github.com/linnoff88-dev/arckhe-hg1.git
 cd HG1
 
 # Instale as dependências
@@ -209,7 +209,7 @@ Cada `git push` na branch `main` dispara:
 
 1. Vá em **Settings** → **Pages**
 2. Source: **GitHub Actions**
-3. URL: `https://linnoff88-dev.github.io/arckhe-hg1/HG1/`
+3. URL: `https://linnoff88-dev.github.io/arckhe-hg1/`
 
 ---
 
@@ -270,8 +270,8 @@ Este projeto está licenciado sob a **Licença MIT** - veja o arquivo [LICENSE](
 
 ## 📞 Contato
 
-- **GitHub Issues:** [Reporte bugs ou sugira features](https://github.com/linnoff88-dev/HG1/issues)
-- **Discussions:** [Perguntas e discussões](https://github.com/linnoff88-dev/HG1/discussions)
+- **GitHub Issues:** [Reporte bugs ou sugira features](https://github.com/linnoff88-dev/arckhe-hg1//issues)
+- **Discussions:** [Perguntas e discussões](https://github.com/linnoff88-dev/arckhe-hg1//discussions)
 - **Email:** [nmaldaner@example.com](mailto:nmaldaner@example.com)
 
 ---
@@ -290,6 +290,6 @@ Este projeto está licenciado sob a **Licença MIT** - veja o arquivo [LICENSE](
 
 **🤖 Feito com ❤️ pela comunidade de robótica**
 
-[🌟 Star no GitHub](https://github.com/linnoff88-dev/HG1) • [🐛 Reportar Bug](https://github.com/linnoff88-dev/HG1/issues) • [💡 Sugerir Feature](https://github.com/linnoff88-dev/HG1/issues/new)
+[🌟 Star no GitHub](https://github.com/linnoff88-dev/arckhe-hg1) • [🐛 Reportar Bug](https://github.com/linnoff88-dev/arckhe-hg1//issues) • [💡 Sugerir Feature](https://github.com/linnoff88-dev/arckhe-hg1//issues/new)
 
 </div>

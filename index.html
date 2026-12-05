@@ -1,11 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>arckhe-hg1 — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-hg1/capa/favicon.ico" type="image/x-icon">
-<style>
+<!DOCTYPE html><html lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>arckhe-hg1 — ARCKHÉ AI</title><link rel="icon" href="https://linnoff88-dev.github.io/arckhe-hg1/capa/favicon.ico" type="image/x-icon"><style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
 .hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
@@ -30,79 +54,12 @@ td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
 img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
 .rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
 .rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>arckhe-hg1</h1><p>&gt; Domine Robôs Humanoides do Zero ao Avançado</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-hg1/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-hg1/guia/">Guia</a></div>
-<div class="wrap">
-<p><a href="capa/capa.png">![arckhe-hg1 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-hg1/)</p>
-<h1>🤖 Academia de Humanoides (HG1)</h1>
-<p>> <strong>Domine Robôs Humanoides do Zero ao Avançado</strong></p>
-<p>> Plataforma educacional 100% gratuita e open-source sobre robótica humanoide</p>
-<p><a href="https://img.shields.io/badge/license-MIT-blue.svg">![MIT License</a>](LICENSE)</p>
-<p><a href="https://img.shields.io/badge/Built%20with-Docusaurus%203-brightgreen.svg">![Built with Docusaurus</a>](https://docusaurus.io/)</p>
-<p><a href="https://img.shields.io/badge/TypeScript-5.3-blue.svg">![TypeScript</a>](https://www.typescriptlang.org/)</p>
-<p><a href="https://github.com/linnoff88-dev/HG1/actions/workflows/deploy.yml/badge.svg">![Deploy Status</a>](https://github.com/linnoff88-dev/HG1/actions)</p>
-<p>🌐 <strong><a href="https://linnoff88-dev.github.io/arckhe-hg1/HG1/">Acesse o site</a></strong></p>
-<p>---</p>
-<h2>📚 Sobre o Projeto</h2>
-<p>A <strong>Academia de Humanoides (HG1)</strong> é uma jornada de aprendizagem progressiva sobre robôs humanoides, desde fundamentos teóricos até programação avançada com ROS2 e IA.</p>
-<p>Inspirada no padrão <strong>FETD (Formação em Engenharia de Tecnologia Digital)</strong>, a plataforma oferece:</p>
-<ul>
-<li>✅ <strong>100% Gratuito</strong> - Todo conteúdo livre e acessível</li>
-<li>✅ <strong>Open Source</strong> - Código aberto no GitHub</li>
-<li>✅ <strong>Progressivo</strong> - Do básico ao avançado, passo a passo</li>
-<li>✅ <strong>Prático</strong> - Aplicações reais, simuladores e exemplos de código</li>
-<li>✅ <strong>Atualizado</strong> - Conteúdo sobre modelos 2024 (Tesla Optimus, Unitree H1, Figure 02)</li>
-</ul>
-<p>---</p>
-<h2>🎯 Estrutura de Aprendizagem</h2>
-<h3>🔵 **Tier 1: Conhecendo Humanoides** (Fundamentos)</h3>
-<p><strong>10 módulos completos</strong> explorando os fundamentos da robótica humanoide:</p>
-<table>
-<tr><th>#</th><th>Módulo</th><th>Tempo</th><th>Conteúdo</th></tr>
-<tr><th>1</th><th>🤖 Introdução aos Humanoides</th><th>10 min</th><th>O que são, história, aplicações</th></tr>
-<tr><th>2</th><th>📜 História e Evolução</th><th>15 min</th><th>WABOT-1 até Tesla Optimus (2024)</th></tr>
-<tr><th>3</th><th>🤖 Principais Modelos</th><th>20 min</th><th>Unitree H1, Optimus, Figure 02, Atlas</th></tr>
-<tr><th>4</th><th>🎯 Sensores</th><th>18 min</th><th>Câmeras, LIDAR, IMU, força, e-skin</th></tr>
-<tr><th>5</th><th>🦾 Atuadores e Controle</th><th>20 min</th><th>Servos, QDD, hidráulica, controle de torque</th></tr>
-<tr><th>6</th><th>💻 Computação Embarcada</th><th>16 min</th><th>Jetson, MCU, CANbus, arquitetura</th></tr>
-<tr><th>7</th><th>🔋 Energia e Bateria</th><th>14 min</th><th>Li-Ion, LFP, BMS, autonomia</th></tr>
-<tr><th>8</th><th>🧠 Software e IA</th><th>22 min</th><th>ROS2, RL, LLMs, SLAM, visão</th></tr>
-<tr><th>9</th><th>🏭 Aplicações Práticas</th><th>16 min</th><th>Tesla, BMW, Amazon (casos reais)</th></tr>
-<tr><th>10</th><th>🔮 O Futuro dos Humanoides</th><th>18 min</th><th>Projeções 2025-2050</th></tr>
-</table>
-<p><strong>Total:</strong> ~3 horas de conteúdo rico com tabs interativos, tabelas comparativas e exemplos de código.</p>
-<p>---</p>
-<h3>🟣 **Tier 2: Operando Humanoides** (Em breve)</h3>
-<p>Aprenda a controlar robôs humanoides:</p>
-<ul>
-<li>Interfaces de controle e telemetria</li>
-<li>Segurança e melhores práticas</li>
-<li>Calibração e manutenção</li>
-<li>Simuladores virtuais (Gazebo, Isaac Sim)</li>
-</ul>
-<p>---</p>
-<h3>🟢 **Tier 3: Programando Humanoides** (Em breve)</h3>
-<p>Programação avançada:</p>
-<ul>
-<li>Python para robótica</li>
-<li>ROS2 e frameworks</li>
-<li>Visão computacional e IA</li>
-<li>Navegação autônoma e manipulação</li>
-</ul>
-<p>---</p>
-<h2>🚀 Quick Start - Desenvolvimento Local</h2>
-<h3>Pré-requisitos</h3>
-<pre>
+/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><div class="hero"><h1>arckhe-hg1</h1><p>&gt; Domine Robôs Humanoides do Zero ao Avançado</p></div><div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-hg1/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-hg1/guia/">Guia</a></div><div class="wrap"><p><a href="capa/capa.png">![arckhe-hg1 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-hg1/)</p><h1>🤖 Academia de Humanoides (HG1)</h1><p>><strong>Domine Robôs Humanoides do Zero ao Avançado</strong></p><p>> Plataforma educacional 100% gratuita e open-source sobre robótica humanoide</p><p><a href="https://img.shields.io/badge/license-MIT-blue.svg">![MIT License</a>](LICENSE)</p><p><a href="https://img.shields.io/badge/Built%20with-Docusaurus%203-brightgreen.svg">![Built with Docusaurus</a>](https://docusaurus.io/)</p><p><a href="https://img.shields.io/badge/TypeScript-5.3-blue.svg">![TypeScript</a>](https://www.typescriptlang.org/)</p><p><a href="https://github.com/linnoff88-dev/arckhe-hg1//actions/workflows/deploy.yml/badge.svg">![Deploy Status</a>](https://github.com/linnoff88-dev/arckhe-hg1/actions)</p><p>🌐 <strong><a href="https://linnoff88-dev.github.io/arckhe-hg1/">Acesse o site</a></strong></p><p>---</p><h2>📚 Sobre o Projeto</h2><p>A <strong>Academia de Humanoides (HG1)</strong> é uma jornada de aprendizagem progressiva sobre robôs humanoides, desde fundamentos teóricos até programação avançada com ROS2 e IA.</p><p>Inspirada no padrão <strong>FETD (Formação em Engenharia de Tecnologia Digital)</strong>, a plataforma oferece:</p><ul><li>✅ <strong>100% Gratuito</strong> - Todo conteúdo livre e acessível</li><li>✅ <strong>Open Source</strong> - Código aberto no GitHub</li><li>✅ <strong>Progressivo</strong> - Do básico ao avançado, passo a passo</li><li>✅ <strong>Prático</strong> - Aplicações reais, simuladores e exemplos de código</li><li>✅ <strong>Atualizado</strong> - Conteúdo sobre modelos 2024 (Tesla Optimus, Unitree H1, Figure 02)</li></ul><p>---</p><h2>🎯 Estrutura de Aprendizagem</h2><h3>🔵 **Tier 1: Conhecendo Humanoides** (Fundamentos)</h3><p><strong>10 módulos completos</strong> explorando os fundamentos da robótica humanoide:</p><table><tr><th>#</th><th>Módulo</th><th>Tempo</th><th>Conteúdo</th></tr><tr><th>1</th><th>🤖 Introdução aos Humanoides</th><th>10 min</th><th>O que são, história, aplicações</th></tr><tr><th>2</th><th>📜 História e Evolução</th><th>15 min</th><th>WABOT-1 até Tesla Optimus (2024)</th></tr><tr><th>3</th><th>🤖 Principais Modelos</th><th>20 min</th><th>Unitree H1, Optimus, Figure 02, Atlas</th></tr><tr><th>4</th><th>🎯 Sensores</th><th>18 min</th><th>Câmeras, LIDAR, IMU, força, e-skin</th></tr><tr><th>5</th><th>🦾 Atuadores e Controle</th><th>20 min</th><th>Servos, QDD, hidráulica, controle de torque</th></tr><tr><th>6</th><th>💻 Computação Embarcada</th><th>16 min</th><th>Jetson, MCU, CANbus, arquitetura</th></tr><tr><th>7</th><th>🔋 Energia e Bateria</th><th>14 min</th><th>Li-Ion, LFP, BMS, autonomia</th></tr><tr><th>8</th><th>🧠 Software e IA</th><th>22 min</th><th>ROS2, RL, LLMs, SLAM, visão</th></tr><tr><th>9</th><th>🏭 Aplicações Práticas</th><th>16 min</th><th>Tesla, BMW, Amazon (casos reais)</th></tr><tr><th>10</th><th>🔮 O Futuro dos Humanoides</th><th>18 min</th><th>Projeções 2025-2050</th></tr></table><p><strong>Total:</strong> ~3 horas de conteúdo rico com tabs interativos, tabelas comparativas e exemplos de código.</p><p>---</p><h3>🟣 **Tier 2: Operando Humanoides** (Em breve)</h3><p>Aprenda a controlar robôs humanoides:</p><ul><li>Interfaces de controle e telemetria</li><li>Segurança e melhores práticas</li><li>Calibração e manutenção</li><li>Simuladores virtuais (Gazebo, Isaac Sim)</li></ul><p>---</p><h3>🟢 **Tier 3: Programando Humanoides** (Em breve)</h3><p>Programação avançada:</p><ul><li>Python para robótica</li><li>ROS2 e frameworks</li><li>Visão computacional e IA</li><li>Navegação autônoma e manipulação</li></ul><p>---</p><h2>🚀 Quick Start - Desenvolvimento Local</h2><h3>Pré-requisitos</h3><pre>
 Node.js 18.0+
 pnpm 8.0+
-</pre>
-<h3>Instalação</h3>
-<pre>
+</pre><h3>Instalação</h3><pre>
 # Clone o repositório
-git clone https://github.com/linnoff88-dev/HG1.git
+git clone https://github.com/linnoff88-dev/arckhe-hg1.git
 cd HG1
 
 # Instale as dependências
@@ -110,19 +67,13 @@ pnpm install
 
 # Inicie o servidor de desenvolvimento
 pnpm start
-</pre>
-<p>O site estará disponível em <strong><code>http://localhost:3000/HG1/</code></strong></p>
-<h3>Build para Produção</h3>
-<pre>
+</pre><p>O site estará disponível em <strong><code>http://localhost:3000/HG1/</code></strong></p><h3>Build para Produção</h3><pre>
 # Gera build estático
 pnpm build
 
 # Serve o build localmente
 pnpm serve
-</pre>
-<p>---</p>
-<h2>📁 Estrutura do Projeto</h2>
-<pre>
+</pre><p>---</p><h2>📁 Estrutura do Projeto</h2><pre>
 HG1/
 ├── docs/                       # Conteúdo educacional (MDX)
 │   ├── tier1/                 # ✅ 10 módulos completos
@@ -151,126 +102,59 @@ HG1/
 │       └── deploy.yml         # CI/CD para GitHub Pages
 ├── docusaurus.config.ts       # Configuração principal
 └── sidebars.ts                # Navegação lateral
-</pre>
-<p>---</p>
-<h2>🛠️ Tech Stack</h2>
-<table>
-<tr><th>Categoria</th><th>Tecnologia</th></tr>
-<tr><th>**Framework**</th><th>[Docusaurus 3.5.2](https://docusaurus.io/)</th></tr>
-<tr><th>**Linguagem**</th><th>[TypeScript 5.3](https://www.typescriptlang.org/)</th></tr>
-<tr><th>**Styling**</th><th>CSS Modules + Infima</th></tr>
-<tr><th>**Deployment**</th><th>GitHub Pages (Actions)</th></tr>
-<tr><th>**Package Manager**</th><th>pnpm 8</th></tr>
-<tr><th>**Content**</th><th>MDX (Markdown + React)</th></tr>
-</table>
-<p>---</p>
-<h2>🎨 Design e UX</h2>
-<h3>Padrão FETD/FEI</h3>
-<p>O projeto segue o padrão de design FETD (Formação em Engenharia de Tecnologia Digital):</p>
-<ul>
-<li><strong>Homepage Interativa:</strong> Quiz de 3 perguntas que recomenda o tier ideal</li>
-<li><strong>Cards Visuais:</strong> Grandes ícones, slogans motivadores, benefícios claros</li>
-<li><strong>Navegação Direta:</strong> Homepage → Conteúdo (máximo 2 cliques)</li>
-<li><strong>Sistema de Cores:</strong></li>
-<li>🔵 Tier 1: Azul <code>#3B82F6</code></li>
-<li>🟣 Tier 2: Roxo <code>#9b59b6</code></li>
-<li>🟢 Tier 3: Verde <code>#10B981</code></li>
-</ul>
-<h3>Componentes Interativos</h3>
-<ul>
-<li>✅ Tabs (comparações lado a lado)</li>
-<li>✅ Tabelas responsivas</li>
-<li>✅ Callouts (tips, info, warnings)</li>
-<li>✅ Code blocks com syntax highlighting</li>
-<li>✅ Quiz interativo com estado local</li>
-</ul>
-<p>---</p>
-<h2>📜 Scripts Disponíveis</h2>
-<pre>
+</pre><p>---</p><h2>🛠️ Tech Stack</h2><table><tr><th>Categoria</th><th>Tecnologia</th></tr><tr><th>**Framework**</th><th>[Docusaurus 3.5.2](https://docusaurus.io/)</th></tr><tr><th>**Linguagem**</th><th>[TypeScript 5.3](https://www.typescriptlang.org/)</th></tr><tr><th>**Styling**</th><th>CSS Modules + Infima</th></tr><tr><th>**Deployment**</th><th>GitHub Pages (Actions)</th></tr><tr><th>**Package Manager**</th><th>pnpm 8</th></tr><tr><th>**Content**</th><th>MDX (Markdown + React)</th></tr></table><p>---</p><h2>🎨 Design e UX</h2><h3>Padrão FETD/FEI</h3><p>O projeto segue o padrão de design FETD (Formação em Engenharia de Tecnologia Digital):</p><ul><li><strong>Homepage Interativa:</strong> Quiz de 3 perguntas que recomenda o tier ideal</li><li><strong>Cards Visuais:</strong> Grandes ícones, slogans motivadores, benefícios claros</li><li><strong>Navegação Direta:</strong> Homepage → Conteúdo (máximo 2 cliques)</li><li><strong>Sistema de Cores:</strong></li><li>🔵 Tier 1: Azul <code>#3B82F6</code></li><li>🟣 Tier 2: Roxo <code>#9b59b6</code></li><li>🟢 Tier 3: Verde <code>#10B981</code></li></ul><h3>Componentes Interativos</h3><ul><li>✅ Tabs (comparações lado a lado)</li><li>✅ Tabelas responsivas</li><li>✅ Callouts (tips, info, warnings)</li><li>✅ Code blocks com syntax highlighting</li><li>✅ Quiz interativo com estado local</li></ul><p>---</p><h2>📜 Scripts Disponíveis</h2><pre>
 pnpm start          # Servidor de desenvolvimento (localhost:3000)
 pnpm build          # Build para produção (output: ./build)
 pnpm serve          # Serve build localmente
 pnpm clear          # Limpa cache do Docusaurus
 pnpm swizzle        # Customiza componentes Docusaurus
 pnpm deploy         # Deploy manual (use GitHub Actions)
-</pre>
-<p>---</p>
-<h2>🌐 Deploy e CI/CD</h2>
-<h3>Automático via GitHub Actions</h3>
-<p>Cada <code>git push</code> na branch <code>main</code> dispara:</p>
-<p>1. ✅ Build do Docusaurus</p>
-<p>2. ✅ Testes de compilação</p>
-<p>3. ✅ Deploy para GitHub Pages</p>
-<p><strong>Workflow:</strong> <code>.github/workflows/deploy.yml</code></p>
-<h3>Configuração do GitHub Pages</h3>
-<p>1. Vá em <strong>Settings</strong> → <strong>Pages</strong></p>
-<p>2. Source: <strong>GitHub Actions</strong></p>
-<p>3. URL: <code>https://linnoff88-dev.github.io/arckhe-hg1/HG1/</code></p>
-<p>---</p>
-<h2>📊 Estatísticas do Projeto</h2>
-<pre>
+</pre><p>---</p><h2>🌐 Deploy e CI/CD</h2><h3>Automático via GitHub Actions</h3><p>Cada <code>git push</code> na branch <code>main</code> dispara:</p><p>1. ✅ Build do Docusaurus</p><p>2. ✅ Testes de compilação</p><p>3. ✅ Deploy para GitHub Pages</p><p><strong>Workflow:</strong><code>.github/workflows/deploy.yml</code></p><h3>Configuração do GitHub Pages</h3><p>1. Vá em <strong>Settings</strong> → <strong>Pages</strong></p><p>2. Source: <strong>GitHub Actions</strong></p><p>3. URL: <code>https://linnoff88-dev.github.io/arckhe-hg1/</code></p><p>---</p><h2>📊 Estatísticas do Projeto</h2><pre>
 📄 Arquivos MDX: 10 módulos Tier 1
 📝 Linhas de código: ~6,000 (conteúdo educacional)
 ⏱️ Tempo de leitura: ~3 horas (Tier 1)
 🎯 Módulos planejados: 25+ (todos os tiers)
 📦 Tamanho do build: ~8 MB
 🚀 Performance: 95+ (Lighthouse)
-</pre>
-<p>---</p>
-<h2>🤝 Contribuindo</h2>
-<p>Contribuições são muito bem-vindas! Para contribuir:</p>
-<p>1. <strong>Fork</strong> o repositório</p>
-<p>2. Crie uma <strong>branch</strong> para sua feature (<code>git checkout -b feature/MinhaFeature</code>)</p>
-<p>3. <strong>Commit</strong> suas mudanças (<code>git commit -m 'feat: adiciona nova seção sobre sensores'</code>)</p>
-<p>4. <strong>Push</strong> para a branch (<code>git push origin feature/MinhaFeature</code>)</p>
-<p>5. Abra um <strong>Pull Request</strong></p>
-<h3>Guidelines</h3>
-<ul>
-<li>Use commits semânticos (feat, fix, docs, style, refactor, test, chore)</li>
-<li>MDX: Siga o padrão dos módulos existentes (tabs, callouts, code blocks)</li>
-<li>Imagens: Otimize antes de adicionar (< 200KB)</li>
-<li>Links: Sempre use HTTPS</li>
-</ul>
-<p>---</p>
-<h2>📄 Licença</h2>
-<p>Este projeto está licenciado sob a <strong>Licença MIT</strong> - veja o arquivo <a href="LICENSE">LICENSE</a> para detalhes.</p>
-<p>---</p>
-<h2>🙏 Agradecimentos e Referências</h2>
-<h3>Projetos que Inspiraram</h3>
-<ul>
-<li><strong>FETD, FEI, FEP</strong> - Padrão de design e estrutura de cursos (https://linnoff88-dev.github.io/arckhe-hg1)</li>
-<li><strong>Unitree Robotics</strong> - Documentação técnica e especificações</li>
-<li><strong>Boston Dynamics</strong> - Vídeos e materiais educacionais</li>
-<li><strong>Tesla AI</strong> - Blog e updates sobre Optimus</li>
-</ul>
-<h3>Comunidade</h3>
-<ul>
-<li><a href="https://reddit.com/r/robotics">r/robotics</a> - Discussões e novidades</li>
-<li><a href="https://discourse.ros.org/">ROS Discourse</a> - Comunidade ROS2</li>
-<li><a href="https://www.unitree.com/community">Unitree Community</a> - Fórum oficial</li>
-</ul>
-<p>---</p>
-<h2>📞 Contato</h2>
-<ul>
-<li><strong>GitHub Issues:</strong> <a href="https://github.com/linnoff88-dev/HG1/issues">Reporte bugs ou sugira features</a></li>
-<li><strong>Discussions:</strong> <a href="https://github.com/linnoff88-dev/HG1/discussions">Perguntas e discussões</a></li>
-<li><strong>Email:</strong> <a href="mailto:nmaldaner@example.com">nmaldaner@example.com</a></li>
-</ul>
-<p>---</p>
-<h2>🗺️ Roadmap</h2>
-<ul>
-<li>[x] <strong>Q4 2024:</strong> Tier 1 completo (10 módulos)</li>
-<li>[ ] <strong>Q1 2025:</strong> Tier 2 - Operação e Simuladores</li>
-<li>[ ] <strong>Q2 2025:</strong> Tier 3 - Programação ROS2</li>
-<li>[ ] <strong>Q3 2025:</strong> Projetos práticos e certificados</li>
-<li>[ ] <strong>Q4 2025:</strong> Integração com simuladores online</li>
-</ul>
-<p>---</p>
-<p><div align="center"></p>
-<p><strong>🤖 Feito com ❤️ pela comunidade de robótica</strong></p>
-<p><a href="https://github.com/linnoff88-dev/HG1">🌟 Star no GitHub</a> • <a href="https://github.com/linnoff88-dev/HG1/issues">🐛 Reportar Bug</a> • <a href="https://github.com/linnoff88-dev/HG1/issues/new">💡 Sugerir Feature</a></p>
-<p></div></p>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-hg1">arckhe-hg1</a></div>
-</body>
-</html>
+</pre><p>---</p><h2>🤝 Contribuindo</h2><p>Contribuições são muito bem-vindas! Para contribuir:</p><p>1. <strong>Fork</strong> o repositório</p><p>2. Crie uma <strong>branch</strong> para sua feature (<code>git checkout -b feature/MinhaFeature</code>)</p><p>3. <strong>Commit</strong> suas mudanças (<code>git commit -m 'feat: adiciona nova seção sobre sensores'</code>)</p><p>4. <strong>Push</strong> para a branch (<code>git push origin feature/MinhaFeature</code>)</p><p>5. Abra um <strong>Pull Request</strong></p><h3>Guidelines</h3><ul><li>Use commits semânticos (feat, fix, docs, style, refactor, test, chore)</li><li>MDX: Siga o padrão dos módulos existentes (tabs, callouts, code blocks)</li><li>Imagens: Otimize antes de adicionar (< 200KB)</li><li>Links: Sempre use HTTPS</li></ul><p>---</p><h2>📄 Licença</h2><p>Este projeto está licenciado sob a <strong>Licença MIT</strong> - veja o arquivo <a href="LICENSE">LICENSE</a> para detalhes.</p><p>---</p><h2>🙏 Agradecimentos e Referências</h2><h3>Projetos que Inspiraram</h3><ul><li><strong>FETD, FEI, FEP</strong> - Padrão de design e estrutura de cursos (https://linnoff88-dev.github.io/arckhe-hg1)</li><li><strong>Unitree Robotics</strong> - Documentação técnica e especificações</li><li><strong>Boston Dynamics</strong> - Vídeos e materiais educacionais</li><li><strong>Tesla AI</strong> - Blog e updates sobre Optimus</li></ul><h3>Comunidade</h3><ul><li><a href="https://reddit.com/r/robotics">r/robotics</a> - Discussões e novidades</li><li><a href="https://discourse.ros.org/">ROS Discourse</a> - Comunidade ROS2</li><li><a href="https://www.unitree.com/community">Unitree Community</a> - Fórum oficial</li></ul><p>---</p><h2>📞 Contato</h2><ul><li><strong>GitHub Issues:</strong><a href="https://github.com/linnoff88-dev/arckhe-hg1//issues">Reporte bugs ou sugira features</a></li><li><strong>Discussions:</strong><a href="https://github.com/linnoff88-dev/arckhe-hg1//discussions">Perguntas e discussões</a></li><li><strong>Email:</strong><a href="mailto:nmaldaner@example.com">nmaldaner@example.com</a></li></ul><p>---</p><h2>🗺️ Roadmap</h2><ul><li>[x] <strong>Q4 2024:</strong> Tier 1 completo (10 módulos)</li><li>[ ] <strong>Q1 2025:</strong> Tier 2 - Operação e Simuladores</li><li>[ ] <strong>Q2 2025:</strong> Tier 3 - Programação ROS2</li><li>[ ] <strong>Q3 2025:</strong> Projetos práticos e certificados</li><li>[ ] <strong>Q4 2025:</strong> Integração com simuladores online</li></ul><p>---</p><p><div align="center"></p><p><strong>🤖 Feito com ❤️ pela comunidade de robótica</strong></p><p><a href="https://github.com/linnoff88-dev/arckhe-hg1">🌟 Star no GitHub</a> • <a href="https://github.com/linnoff88-dev/arckhe-hg1//issues">🐛 Reportar Bug</a> • <a href="https://github.com/linnoff88-dev/arckhe-hg1//issues/new">💡 Sugerir Feature</a></p><p></div></p></div><div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-hg1">arckhe-hg1</a></div><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
