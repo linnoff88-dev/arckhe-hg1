@@ -205,4 +205,4 @@ colors: {
 
 **Criado por:** Claude Code
 **Projeto:** HG1 - Academia de Humanoides
-**Baseado em:** FETD, FEI, FEP (https://linnoff88-dev.github.io/arckhe-hg1)
+**Baseado em:** FETD, FEI, FEP (https://linnoff88-dev.github.io/arckhe-hg1/guia/)

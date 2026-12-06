@@ -1,4 +1,4 @@
-[![arckhe-hg1 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hg1/)
+[![arckhe-hg1 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hg1/guia/)
 
 # 🤖 Academia de Humanoides (HG1)
 
@@ -10,7 +10,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue.svg)](https://www.typescriptlang.org/)
 [![Deploy Status](https://github.com/linnoff88-dev/arckhe-hg1//actions/workflows/deploy.yml/badge.svg)](https://github.com/linnoff88-dev/arckhe-hg1//actions)
 
-🌐 **[Acesse o site](https://linnoff88-dev.github.io/arckhe-hg1/)**
+🌐 **[Acesse o site](https://linnoff88-dev.github.io/arckhe-hg1/guia/)**
 
 ---
 
@@ -209,7 +209,7 @@ Cada `git push` na branch `main` dispara:
 
 1. Vá em **Settings** → **Pages**
 2. Source: **GitHub Actions**
-3. URL: `https://linnoff88-dev.github.io/arckhe-hg1/`
+3. URL: `https://linnoff88-dev.github.io/arckhe-hg1/guia/
 
 ---
 
@@ -255,7 +255,7 @@ Este projeto está licenciado sob a **Licença MIT** - veja o arquivo [LICENSE](
 
 ### Projetos que Inspiraram
 
-- **FETD, FEI, FEP** - Padrão de design e estrutura de cursos (https://linnoff88-dev.github.io/arckhe-hg1)
+- **FETD, FEI, FEP** - Padrão de design e estrutura de cursos (https://linnoff88-dev.github.io/arckhe-hg1/guia/)
 - **Unitree Robotics** - Documentação técnica e especificações
 - **Boston Dynamics** - Vídeos e materiais educacionais
 - **Tesla AI** - Blog e updates sobre Optimus
