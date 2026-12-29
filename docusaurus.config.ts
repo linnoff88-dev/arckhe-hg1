@@ -8,14 +8,14 @@ const config: Config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://linnoff88-dev.github.io/arckhe-hg1',
+  url: 'https://linnoff88-dev.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/arckhe-HG1/',
+  baseUrl: '/arckhe-hg1/',
 
   // GitHub pages deployment config.
   organizationName: 'linnoff88-dev', // Your GitHub org/user name.
-  projectName: 'HG1', // Your repo name.
+  projectName: 'arckhe-hg1', // Your repo name.
   trailingSlash: false,
 
   onBrokenLinks: 'throw',
@@ -36,7 +36,7 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           // Please change this to your repo.
-          editUrl: 'https://github.com/linnoff88-dev/arckhe-HG1/tree/main/',
+          editUrl: 'https://github.com/linnoff88-dev/arckhe-hg1/tree/main/',
         },
         blog: false, // Disable blog for MVP
         theme: {
@@ -94,7 +94,7 @@ const config: Config = {
             },
             {
               label: 'Contribuir',
-              href: 'https://github.com/linnoff88-dev/arckhe-HG1/blob/main/CONTRIBUTING.md',
+              href: 'https://github.com/linnoff88-dev/arckhe-hg1/blob/main/CONTRIBUTING.md',
             },
           ],
         },
